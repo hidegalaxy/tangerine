@@ -979,8 +979,12 @@ function bucle(now) {
 // Lógica de Tangerine: qué toca cada día, escalones, correr, pruebas, recolocar y resumen semanal.
 // Son funciones puras sobre el registro. Este bloque se copia en Codigo.gs y Panel.html con `node sincronizar.js`.
 const PLAN = (() => {
-  const INICIO = '2026-11-09'; // lunes de la primera semana: todo empieza aquí (lo decidió Toon el 30/10)
-  const INICIO_CAL = INICIO; // A/B y la prueba de cada 4 semanas cuentan desde aquí
+  // Reinicio desde cero el martes 1/12 (lo decidió Toon el 30/11; el primer inicio fue el 9/11).
+  // Lo apuntado antes de INICIO no cuenta para escalones ni para correr (solo queda la rodilla).
+  const INICIO = '2026-12-01'; // primer día del plan
+  const INICIO_CAL = '2026-11-30'; // lunes de la semana 1: A/B y la prueba de cada 4 semanas cuentan desde aquí
+  // Semana 1 empieza en martes: calistenia martes, jueves y viernes; correr el miércoles.
+  const PRIMERA = { '2026-12-01': 'A', '2026-12-02': 'run', '2026-12-03': 'B', '2026-12-04': 'A' };
   const CARRERA = { nombre: 'Mitja Marató Costa Barcelona Maresme', corto: 'Media de la Maresme', dia: '2027-10-31', lugar: 'Pineda de Mar → Calella' };
   // Lunes a domingo. 'cal' se convierte en A o B según la semana; el viernes de cada 4.ª semana es la prueba.
   const SEMANA = ['cal', 'run', 'cal', 'run', 'cal', 'sab', 'run'];
@@ -1030,8 +1034,8 @@ const PLAN = (() => {
     { r: 2, c: 720, a: 60 }, { r: 1, c: 1200 }, { r: 1, c: 1500 }, { r: 1, c: 1800 },
   ];
   const FASES = [
-    { desde: '2026-11-09', n: 'Andar y correr', corto: '→ 30′' },
-    { desde: '2027-01-11', n: 'Base', corto: 'Base' },
+    { desde: '2026-12-01', n: 'Andar y correr', corto: '→ 30′' },
+    { desde: '2027-02-01', n: 'Base', corto: 'Base' },
     { desde: '2027-05-03', n: '10K cómodo', corto: '10K' },
     { desde: '2027-07-12', n: 'Plan de media', corto: 'Media' },
   ];
@@ -1102,6 +1106,8 @@ const PLAN = (() => {
     Object.keys(EJ).forEach(id => { E.paso[id] = EJ[id].paso; });
     const quitadas = new Set(), ignorados = new Set();
     for (const e of L) {
+      const fecha = e.dia || e.de || e.desde;
+      if (fecha && fecha < INICIO && ['sesion', 'mover', 'saltar', 'garmin'].includes(e.tipo)) continue; // de antes del reinicio
       if (e.tipo === 'sesion') {
         const para = e.para || e.dia;
         E.hechos[para] = e;
@@ -1159,6 +1165,7 @@ const PLAN = (() => {
   function pausaDe(E, dia) { return E.pausas.find(p => dia >= p.desde && dia <= p.hasta) || null; }
   function tipoBase(dia) {
     if (dia < INICIO) return null;
+    if (Object.prototype.hasOwnProperty.call(PRIMERA, dia)) return PRIMERA[dia];
     const d = semanaDia(dia), b = SEMANA[d];
     if (b !== 'cal') return b;
     if (dia < INICIO_CAL) return null;
@@ -1557,7 +1564,7 @@ const PLAN = (() => {
     });
 
     if (x.pausa) h += `<section class="ahora quieto"><span class="eti">Hoy</span><h2>${esc(x.pausa)}</h2><p>Hoy no hay entreno.</p></section>`;
-    else if (!x.tipo) h += `<section class="ahora quieto"><span class="eti">Hoy</span><h2>Descanso</h2><p>${hoy < P.INICIO ? 'El plan empieza el lunes ' + Number(P.INICIO.slice(8)) + ' de noviembre.' : 'Hoy toca descansar.'}</p></section>`;
+    else if (!x.tipo) h += `<section class="ahora quieto"><span class="eti">Hoy</span><h2>Descanso</h2><p>${hoy < P.INICIO ? 'El plan empieza el ' + Number(P.INICIO.slice(8)) + '/' + Number(P.INICIO.slice(5, 7)) + '.' : 'Hoy toca descansar.'}</p></section>`;
     else if (x.hecho) {
       const sig = siguiente(hoy);
       h += `<section class="ahora quieto"><span class="eti">Hoy · hecho</span><h2>${P.titulo(x.tipo)} ${ico.checkG}</h2><p>${esc(resumenDe(x.hecho))}</p>${sig ? `<p>${etiDia(sig.dia, hoy)} ${sig.hora} · ${P.titulo(sig.tipo)}</p>` : ''}</section>`;

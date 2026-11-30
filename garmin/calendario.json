@@ -1,107 +1,19 @@
 [
  {
-  "dia": "2026-11-09",
-  "entreno": "Calistenia A"
- },
- {
-  "dia": "2026-11-10",
-  "entreno": "Correr S1"
- },
- {
-  "dia": "2026-11-11",
-  "entreno": "Calistenia B"
- },
- {
-  "dia": "2026-11-12",
-  "entreno": "Correr S1"
- },
- {
-  "dia": "2026-11-13",
-  "entreno": "Calistenia A"
- },
- {
-  "dia": "2026-11-14",
-  "entreno": "Movilidad sábado"
- },
- {
-  "dia": "2026-11-15",
-  "entreno": "Correr S1"
- },
- {
-  "dia": "2026-11-16",
-  "entreno": "Calistenia B"
- },
- {
-  "dia": "2026-11-17",
-  "entreno": "Correr S2"
- },
- {
-  "dia": "2026-11-18",
-  "entreno": "Calistenia A"
- },
- {
-  "dia": "2026-11-19",
-  "entreno": "Correr S2"
- },
- {
-  "dia": "2026-11-20",
-  "entreno": "Calistenia B"
- },
- {
-  "dia": "2026-11-21",
-  "entreno": "Movilidad sábado"
- },
- {
-  "dia": "2026-11-22",
-  "entreno": "Correr S2"
- },
- {
-  "dia": "2026-11-23",
-  "entreno": "Calistenia A"
- },
- {
-  "dia": "2026-11-24",
-  "entreno": "Correr S3"
- },
- {
-  "dia": "2026-11-25",
-  "entreno": "Calistenia B"
- },
- {
-  "dia": "2026-11-26",
-  "entreno": "Correr S3"
- },
- {
-  "dia": "2026-11-27",
-  "entreno": "Calistenia A"
- },
- {
-  "dia": "2026-11-28",
-  "entreno": "Movilidad sábado"
- },
- {
-  "dia": "2026-11-29",
-  "entreno": "Correr S3"
- },
- {
-  "dia": "2026-11-30",
-  "entreno": "Calistenia B"
- },
- {
   "dia": "2026-12-01",
-  "entreno": "Correr S4"
+  "entreno": "Calistenia A"
  },
  {
   "dia": "2026-12-02",
-  "entreno": "Calistenia A"
+  "entreno": "Correr S1"
  },
  {
   "dia": "2026-12-03",
-  "entreno": "Correr S4"
+  "entreno": "Calistenia B"
  },
  {
   "dia": "2026-12-04",
-  "entreno": "Prueba máximos"
+  "entreno": "Calistenia A"
  },
  {
   "dia": "2026-12-05",
@@ -109,11 +21,11 @@
  },
  {
   "dia": "2026-12-10",
-  "entreno": "Correr S4"
+  "entreno": "Correr S1"
  },
  {
   "dia": "2026-12-11",
-  "entreno": "Calistenia A"
+  "entreno": "Calistenia B"
  },
  {
   "dia": "2026-12-12",
@@ -121,27 +33,27 @@
  },
  {
   "dia": "2026-12-13",
-  "entreno": "Correr S5"
+  "entreno": "Correr S1"
  },
  {
   "dia": "2026-12-14",
-  "entreno": "Calistenia B"
- },
- {
-  "dia": "2026-12-15",
-  "entreno": "Correr S5"
- },
- {
-  "dia": "2026-12-16",
   "entreno": "Calistenia A"
  },
  {
+  "dia": "2026-12-15",
+  "entreno": "Correr S2"
+ },
+ {
+  "dia": "2026-12-16",
+  "entreno": "Calistenia B"
+ },
+ {
   "dia": "2026-12-17",
-  "entreno": "Correr S5"
+  "entreno": "Correr S2"
  },
  {
   "dia": "2026-12-18",
-  "entreno": "Calistenia B"
+  "entreno": "Calistenia A"
  },
  {
   "dia": "2026-12-19",
@@ -149,27 +61,27 @@
  },
  {
   "dia": "2026-12-20",
-  "entreno": "Correr S6"
+  "entreno": "Correr S2"
  },
  {
   "dia": "2026-12-21",
-  "entreno": "Calistenia A"
- },
- {
-  "dia": "2026-12-22",
-  "entreno": "Correr S6"
- },
- {
-  "dia": "2026-12-23",
   "entreno": "Calistenia B"
  },
  {
+  "dia": "2026-12-22",
+  "entreno": "Correr S3"
+ },
+ {
+  "dia": "2026-12-23",
+  "entreno": "Calistenia A"
+ },
+ {
   "dia": "2026-12-24",
-  "entreno": "Correr S6"
+  "entreno": "Correr S3"
  },
  {
   "dia": "2026-12-25",
-  "entreno": "Calistenia A"
+  "entreno": "Prueba máximos"
  },
  {
   "dia": "2026-12-26",
@@ -177,11 +89,11 @@
  },
  {
   "dia": "2026-12-31",
-  "entreno": "Correr S7"
+  "entreno": "Correr S3"
  },
  {
   "dia": "2027-01-01",
-  "entreno": "Prueba máximos"
+  "entreno": "Calistenia A"
  },
  {
   "dia": "2027-01-02",
@@ -189,27 +101,27 @@
  },
  {
   "dia": "2027-01-03",
-  "entreno": "Correr S7"
+  "entreno": "Correr S4"
  },
  {
   "dia": "2027-01-04",
-  "entreno": "Calistenia A"
- },
- {
-  "dia": "2027-01-05",
-  "entreno": "Correr S7"
- },
- {
-  "dia": "2027-01-06",
   "entreno": "Calistenia B"
  },
  {
+  "dia": "2027-01-05",
+  "entreno": "Correr S4"
+ },
+ {
+  "dia": "2027-01-06",
+  "entreno": "Calistenia A"
+ },
+ {
   "dia": "2027-01-07",
-  "entreno": "Correr S8"
+  "entreno": "Correr S4"
  },
  {
   "dia": "2027-01-08",
-  "entreno": "Calistenia A"
+  "entreno": "Calistenia B"
  },
  {
   "dia": "2027-01-09",
@@ -217,27 +129,27 @@
  },
  {
   "dia": "2027-01-10",
-  "entreno": "Correr S8"
+  "entreno": "Correr S5"
  },
  {
   "dia": "2027-01-11",
-  "entreno": "Calistenia B"
- },
- {
-  "dia": "2027-01-12",
-  "entreno": "Correr S8"
- },
- {
-  "dia": "2027-01-13",
   "entreno": "Calistenia A"
  },
  {
+  "dia": "2027-01-12",
+  "entreno": "Correr S5"
+ },
+ {
+  "dia": "2027-01-13",
+  "entreno": "Calistenia B"
+ },
+ {
   "dia": "2027-01-14",
-  "entreno": "Correr S9"
+  "entreno": "Correr S5"
  },
  {
   "dia": "2027-01-15",
-  "entreno": "Calistenia B"
+  "entreno": "Calistenia A"
  },
  {
   "dia": "2027-01-16",
@@ -245,14 +157,106 @@
  },
  {
   "dia": "2027-01-17",
-  "entreno": "Correr S9"
+  "entreno": "Correr S6"
  },
  {
   "dia": "2027-01-18",
-  "entreno": "Calistenia A"
+  "entreno": "Calistenia B"
  },
  {
   "dia": "2027-01-19",
+  "entreno": "Correr S6"
+ },
+ {
+  "dia": "2027-01-20",
+  "entreno": "Calistenia A"
+ },
+ {
+  "dia": "2027-01-21",
+  "entreno": "Correr S6"
+ },
+ {
+  "dia": "2027-01-22",
+  "entreno": "Prueba máximos"
+ },
+ {
+  "dia": "2027-01-23",
+  "entreno": "Movilidad sábado"
+ },
+ {
+  "dia": "2027-01-24",
+  "entreno": "Correr S7"
+ },
+ {
+  "dia": "2027-01-25",
+  "entreno": "Calistenia A"
+ },
+ {
+  "dia": "2027-01-26",
+  "entreno": "Correr S7"
+ },
+ {
+  "dia": "2027-01-27",
+  "entreno": "Calistenia B"
+ },
+ {
+  "dia": "2027-01-28",
+  "entreno": "Correr S7"
+ },
+ {
+  "dia": "2027-01-29",
+  "entreno": "Calistenia A"
+ },
+ {
+  "dia": "2027-01-30",
+  "entreno": "Movilidad sábado"
+ },
+ {
+  "dia": "2027-01-31",
+  "entreno": "Correr S8"
+ },
+ {
+  "dia": "2027-02-01",
+  "entreno": "Calistenia B"
+ },
+ {
+  "dia": "2027-02-02",
+  "entreno": "Correr S8"
+ },
+ {
+  "dia": "2027-02-03",
+  "entreno": "Calistenia A"
+ },
+ {
+  "dia": "2027-02-04",
+  "entreno": "Correr S8"
+ },
+ {
+  "dia": "2027-02-05",
+  "entreno": "Calistenia B"
+ },
+ {
+  "dia": "2027-02-06",
+  "entreno": "Movilidad sábado"
+ },
+ {
+  "dia": "2027-02-07",
+  "entreno": "Correr S9"
+ },
+ {
+  "dia": "2027-02-08",
+  "entreno": "Calistenia A"
+ },
+ {
+  "dia": "2027-02-09",
+  "entreno": "Correr S9"
+ },
+ {
+  "dia": "2027-02-10",
+  "entreno": "Calistenia B"
+ },
+ {
+  "dia": "2027-02-11",
   "entreno": "Correr S9"
  }
 ]
